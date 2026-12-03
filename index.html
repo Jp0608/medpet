@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Med Pet · Clínica veterinária e pet shop em Sinop, MT</title>
+  <meta name="description" content="Clínica veterinária e pet shop em Sinop, MT: consulta, vacinas, exames, castração, internação, banho e tosa. Agende pelo WhatsApp (66) 99961-8080.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Med Pet · Clínica veterinária e pet shop em Sinop, MT">
+  <meta property="og:description" content="Clínica veterinária e pet shop em Sinop, MT: consulta, vacinas, exames, castração, internação, banho e tosa. Agende pelo WhatsApp (66) 99961-8080.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="./marca.svg" type="image/svg+xml">
+  <!-- primeira pintura: a abertura já no fundo do hero.
+       A folha do site vem em <link> (segura a pintura até chegar), nunca pelo JS. A abertura e as entradas só
+       existem com o JS no ar (classe .js); se ele não subir em 4 s, a trava cai e a página aparece inteira. -->
+  <script>
+    (function () {
+      var d = document.documentElement, q = new URLSearchParams(location.search);
+      d.style.background = '#ffffff';
+      d.classList.add('js');
+      // quem desligou as animações no aparelho vê a página parada; ?animado liga assim mesmo (e fica guardado), ?animado=0 desfaz
+      var anima = q.has('animado') && q.get('animado') !== '0';
+      try {
+        if (q.has('animado')) anima ? localStorage.setItem('animado', '1') : localStorage.removeItem('animado');
+        else anima = localStorage.getItem('animado') === '1';
+      } catch (e) {}
+      if (!anima && matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduzido');
+      if (q.has('pronto')) d.classList.add('pronto');
+      setTimeout(function () { if (!window.__medpetViva) d.classList.remove('js'); }, 4000);
+    })();
+  </script>
+  <style>body{margin:0}.js .abertura{z-index:300;position:fixed;inset:0}</style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":["VeterinaryCare","PetStore"],"name":"Med Pet Clínica Veterinária e Pet Shop","telephone":"+55 66 99961-8080",
+   "address":{"@type":"PostalAddress","streetAddress":"Av. das Itaúbas, 518 A, Jardim Celeste","addressLocality":"Sinop","addressRegion":"MT","postalCode":"78556-710","addressCountry":"BR"},
+   "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"07:30","closes":"12:00"}],
+   "sameAs":["https://www.instagram.com/medpetclinicaveterinaria/"]}
+  </script>
+  <script type="module" crossorigin src="./assets/index-CTkWfzS_.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-RVe4eLoO.css">
+</head>
+<body>
+  <a class="pular" href="#sobre">Pular para o conteúdo</a>
+  <!-- Abertura: o traço escreve "medpet" no fundo do hero, as letras assentam com mola e uma faixa da tinta atravessa a
+     tela e sai inteira, deixando o hero no lugar. Está no HTML para ser a primeira coisa pintada. -->
+<div class="abertura" aria-hidden="true">
+  <div class="abertura__fundo">
+    <svg class="abertura__logo logo" viewBox="0 -44 694 232">
+      <g class="logo__tracos">
+        <path pathLength="1" d="M12 100 V34 Q12 6 41 6 Q70 6 70 34 V100"/>
+        <path pathLength="1" d="M70 34 Q70 6 99 6 Q128 6 128 34 V100"/>
+        <path pathLength="1" d="M166 56 H240 Q240 6 203 6 Q166 6 166 53 Q166 100 206 100 Q228 100 240 87"/>
+        <path pathLength="1" d="M360 53 Q360 6 319 6 Q278 6 278 53 Q278 100 319 100 Q360 100 360 53"/>
+        <path pathLength="1" d="M360 -36 V100"/>
+        <path pathLength="1" d="M410 6 V176"/>
+        <path pathLength="1" d="M410 53 Q410 6 451 6 Q492 6 492 53 Q492 100 451 100 Q410 100 410 53"/>
+        <path pathLength="1" d="M530 56 H604 Q604 6 567 6 Q530 6 530 53 Q530 100 570 100 Q592 100 604 87"/>
+        <path pathLength="1" d="M646 -32 V70 Q646 100 673 100 H681"/>
+        <path pathLength="1" d="M626 14 H678"/>
+      </g>
+    </svg>
+  </div>
+  <div class="abertura__faixa"></div>
+</div>
+
+  <header class="barra" data-barra>
+  <nav class="barra__esq" aria-label="Seções">
+    <a class="barra__link" href="#servicos">
+      <svg class="barra__risco" viewBox="0 0 120 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M-10 34 C 0 2, 8 -8, 15 6 S 22 50, 33 36 S 42 -10, 52 4 S 60 50, 71 36 S 80 -10, 90 4 S 98 50, 109 36 S 120 -6, 130 10"/></svg>
+      <span>Serviços</span>
+    </a>
+    <a class="barra__link" href="#sobre">
+      <svg class="barra__risco" viewBox="0 0 120 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M-10 6 C 0 38, 8 48, 16 34 S 24 -10, 35 4 S 44 50, 55 36 S 62 -10, 73 4 S 82 50, 93 36 S 100 -8, 111 6 S 122 46, 130 30"/></svg>
+      <span>Sobre</span>
+    </a>
+  </nav>
+
+  <a class="barra__logo" href="#topo" aria-label="Med Pet, voltar ao começo">
+    <svg class="marca" viewBox="7 8 334 152" aria-hidden="true"><path class="marca__roxo" fill-rule="evenodd" d="M118.6 11.3L114.9 11.5L113.2 11.9L111.3 13.0L109.9 14.6L109.4 15.6L109.1 16.9L109.0 25.6L108.8 26.5L108.3 27.2L107.6 27.7L106.9 27.9L99.5 27.9L97.8 28.2L96.0 28.8L94.6 29.8L93.4 31.2L92.8 32.8L92.4 34.6L92.4 37.5L92.9 39.6L93.9 41.5L95.5 43.0L96.5 43.4L98.8 43.9L106.9 44.0L107.7 44.1L108.4 44.6L108.8 45.2L109.0 46.1L109.0 53.8L109.1 55.2L109.4 56.2L110.3 58.0L111.4 59.3L112.8 60.0L115.0 60.6L118.6 60.6L120.6 60.2L122.5 59.2L123.9 57.6L124.6 56.2L124.9 55.1L125.2 46.0L125.3 45.1L125.8 44.5L126.4 44.2L127.1 44.0L135.8 43.8L138.0 43.1L139.2 42.4L140.4 41.0L141.2 39.5L141.6 37.6L141.6 34.6L141.2 32.6L140.1 30.6L138.6 29.1L137.2 28.5L135.6 28.1L133.5 27.9L127.8 27.9L126.6 27.7L125.8 27.1L125.2 25.8L125.0 17.9L124.4 15.2L123.5 13.9L122.0 12.5L120.4 11.7ZM173.5 18.9L172.8 20.1L172.3 23.8L170.7 41.4L168.9 56.8L167.7 70.5L167.8 72.0L168.4 73.0L169.0 73.3L169.8 73.5L178.6 73.5L180.2 73.2L181.2 72.3L181.5 71.5L183.8 52.1L184.5 48.1L184.7 47.6L185.2 47.3L185.6 47.5L186.0 48.1L187.4 52.0L192.7 71.0L193.4 72.4L194.4 73.2L195.5 73.5L203.1 73.5L204.8 73.2L205.7 72.2L206.4 70.8L207.1 67.5L209.1 61.5L211.6 52.2L213.4 47.8L213.7 47.3L214.1 47.1L214.5 47.4L214.8 48.4L215.1 52.1L216.0 56.6L217.5 70.9L218.0 72.3L218.5 72.9L219.2 73.3L221.8 73.6L229.0 73.6L230.0 73.4L230.9 72.9L231.4 72.0L231.5 70.9L230.6 59.9L228.5 42.6L226.8 24.4L226.2 20.0L225.5 18.8L224.5 18.2L223.2 17.9L212.8 18.0L211.4 18.2L210.1 19.1L209.5 20.1L207.8 25.1L205.6 33.4L203.7 38.8L202.0 45.2L200.3 49.5L199.9 50.0L199.5 50.3L199.1 50.2L198.7 49.6L197.0 44.9L194.8 36.8L192.7 30.5L191.1 24.6L189.6 20.0L189.0 19.0L188.0 18.3L186.5 18.0L175.9 18.0L174.5 18.2ZM242.4 18.4L241.7 19.3L241.5 20.5L241.4 65.5L241.5 71.0L241.6 72.0L242.0 72.7L243.0 73.4L244.6 73.6L248.6 73.5L279.9 73.6L280.8 73.4L281.6 73.0L282.5 71.9L282.8 70.1L282.7 62.9L282.3 61.8L281.8 61.1L280.9 60.8L278.8 60.6L257.6 60.5L256.7 60.1L256.0 59.1L255.6 55.5L255.7 53.2L255.8 52.3L256.4 51.4L257.2 51.0L273.9 50.8L275.1 50.6L275.9 49.9L276.2 49.2L276.3 48.2L276.4 44.1L276.3 41.9L276.0 41.1L275.7 40.6L274.9 40.1L273.9 39.9L258.6 39.9L257.1 39.6L256.2 38.9L255.8 37.8L255.8 32.4L256.1 31.7L256.5 31.2L257.1 30.9L261.2 30.6L278.2 30.6L279.6 30.5L280.4 30.3L281.2 29.4L281.6 27.9L281.6 20.5L281.5 19.6L281.2 18.9L280.7 18.5L279.9 18.1L276.4 17.9L248.0 17.9L243.6 18.0ZM292.2 18.4L291.4 19.4L291.1 20.6L291.1 70.1L291.3 71.8L291.7 72.7L292.2 73.1L292.9 73.4L295.1 73.6L312.8 73.5L315.4 73.3L318.6 72.6L324.0 70.7L325.9 69.7L329.6 67.2L331.2 65.9L332.4 64.6L335.0 61.4L336.1 59.6L338.3 55.0L339.5 50.0L339.8 47.0L339.7 42.5L338.9 38.4L338.2 36.1L336.7 32.9L334.1 28.6L331.2 25.5L327.2 22.3L322.6 19.9L318.9 18.8L315.0 18.0L309.6 17.8L294.8 17.8L293.2 17.9ZM310.2 31.2L313.2 31.5L317.1 32.7L318.9 33.7L321.5 35.8L322.9 37.6L324.5 41.0L325.2 43.9L325.3 46.2L324.8 49.5L323.8 52.0L322.1 54.6L320.1 56.6L317.9 58.1L315.1 59.1L312.4 59.8L308.2 60.0L307.2 59.8L306.5 59.3L306.0 58.6L305.8 57.8L305.6 55.1L305.7 33.6L306.1 32.4L306.9 31.7L308.0 31.4Z"/><path class="marca__azul" fill-rule="evenodd" d="M61.9 12.3L62.0 12.9L62.5 13.6L65.5 16.5L67.6 18.2L69.1 18.8L70.1 18.8L77.6 17.8L84.4 17.6L88.6 17.8L93.6 18.5L98.2 19.4L101.2 20.2L102.3 20.0L102.6 19.6L102.8 19.0L102.9 13.2L102.7 12.5L102.3 11.9L101.1 11.1L94.5 9.7L87.5 9.0L77.1 9.0L71.5 9.6L68.5 10.2L62.9 11.5L62.2 11.8ZM49.2 16.7L44.4 19.3L38.4 23.2L34.4 26.5L30.4 30.1L27.5 33.1L24.7 36.5L21.0 41.2L18.1 46.0L15.2 51.4L12.0 59.5L9.9 66.8L8.9 72.2L8.0 81.5L8.1 89.2L9.2 97.6L10.3 102.6L12.5 109.9L14.7 115.2L18.2 121.8L20.4 125.4L23.2 129.5L28.3 135.5L32.1 139.3L37.4 143.7L40.2 145.8L43.5 147.8L49.1 151.1L57.0 154.5L60.2 155.6L67.6 157.5L71.8 158.3L77.8 158.9L88.6 158.8L93.1 158.3L96.2 157.8L105.0 155.6L108.5 154.5L116.0 151.2L121.2 148.3L127.4 144.2L131.7 140.7L135.1 137.6L139.2 133.2L142.9 128.6L146.5 123.1L149.9 117.1L153.5 108.4L156.2 98.2L157.1 92.5L157.5 84.8L157.3 76.8L156.2 69.5L153.8 60.2L152.6 56.9L150.0 50.9L148.0 47.3L147.3 46.6L146.8 46.5L145.9 46.9L143.4 49.1L141.2 50.2L140.6 51.0L140.7 52.1L142.8 56.2L146.3 65.9L146.9 68.4L148.2 75.9L148.5 79.9L148.6 85.5L148.2 91.4L147.5 96.0L146.3 101.9L142.6 111.9L138.5 119.2L135.4 123.8L131.5 128.4L129.2 130.8L125.4 134.3L121.0 137.8L116.5 140.8L109.5 144.5L104.5 146.4L100.0 147.8L95.5 148.9L90.5 149.6L85.4 150.0L80.1 150.0L75.6 149.7L70.1 148.9L65.8 147.9L62.5 146.9L55.4 144.2L49.5 141.1L45.4 138.4L40.5 134.6L36.6 131.1L31.7 125.6L27.5 120.0L24.8 115.5L21.1 107.4L19.6 102.8L18.0 96.5L17.1 89.6L16.8 84.2L16.9 81.5L17.3 76.2L17.9 71.4L20.3 62.6L21.3 59.8L23.4 54.9L23.8 53.6L23.7 52.0L22.8 49.4L22.4 47.5L22.4 44.4L23.1 42.1L24.1 40.5L25.1 39.3L26.1 38.5L28.1 37.3L31.2 36.3L36.4 35.6L37.9 35.1L38.9 34.1L44.0 27.9L45.6 26.1L47.6 24.8L51.2 23.6L51.9 23.2L52.3 22.5L52.4 21.4L51.6 17.0L51.3 16.6L50.7 16.3L50.1 16.3ZM58.0 17.7L57.6 18.2L57.6 19.0L58.4 22.9L58.9 26.4L58.8 27.4L58.3 28.1L57.0 28.7L52.0 29.0L49.8 29.8L48.0 31.4L44.0 36.2L42.6 38.4L41.5 39.5L40.1 40.3L38.6 40.8L32.4 41.7L30.1 42.4L29.0 43.1L28.2 44.0L27.8 45.1L27.7 46.2L27.9 47.6L28.3 49.0L30.0 52.0L31.4 53.7L33.6 55.2L34.8 55.7L35.9 55.9L40.6 55.9L44.5 56.8L49.2 56.6L51.0 56.8L52.5 57.4L53.9 58.6L54.9 60.1L56.0 63.5L56.2 65.2L56.1 69.6L55.1 74.4L53.1 80.5L52.9 83.4L53.1 84.2L54.1 86.8L54.2 90.1L54.9 92.6L55.1 93.9L55.2 98.4L55.8 103.4L56.4 105.9L58.7 112.0L59.8 116.6L60.6 120.8L61.1 125.9L62.2 132.1L62.0 133.4L61.5 134.4L60.6 135.2L58.4 136.3L58.1 136.8L58.2 137.4L59.2 138.3L63.0 140.1L66.6 141.5L70.4 142.4L71.3 142.2L73.0 141.0L74.9 139.9L75.5 139.2L75.9 138.2L77.5 129.0L77.5 126.8L76.9 124.2L75.7 121.5L70.5 113.4L69.4 110.6L68.2 107.0L68.0 105.6L68.2 103.8L69.8 98.0L69.9 95.8L69.6 94.0L69.2 93.0L68.2 92.1L64.8 90.9L63.6 90.0L62.9 89.2L62.0 87.6L61.3 85.4L61.6 83.9L62.8 81.6L64.2 78.1L65.1 76.8L67.1 74.6L68.8 73.5L70.7 72.5L71.4 71.8L71.7 70.8L71.3 68.5L71.5 68.1L72.0 67.8L74.8 68.3L76.4 69.2L83.2 74.6L85.9 77.4L87.4 79.5L88.5 82.0L91.3 91.2L92.3 92.9L93.4 94.0L94.4 94.6L95.4 94.9L102.4 95.5L105.1 96.2L106.6 96.7L108.6 97.7L110.6 99.0L114.5 102.6L117.4 106.6L118.8 109.9L120.4 114.4L121.4 118.0L122.3 123.5L122.9 128.7L123.2 129.2L123.5 129.4L124.4 129.3L127.4 126.4L131.3 121.8L132.4 120.2L135.0 115.9L135.2 114.9L134.9 113.6L131.9 107.9L128.6 103.4L125.5 99.9L121.0 96.0L115.0 91.2L111.3 88.0L108.9 85.1L104.8 79.4L101.8 76.0L100.0 74.4L94.8 70.4L91.6 67.5L89.8 64.4L86.9 58.1L85.5 56.0L82.8 52.8L81.8 51.2L80.0 47.0L78.4 44.1L77.0 42.2L72.9 38.0L70.1 33.6L69.1 31.8L67.1 26.2L66.2 24.4L64.9 22.8L59.8 18.4L58.7 17.7ZM206.1 84.1L203.4 83.4L200.0 83.1L175.2 83.1L170.9 83.2L170.1 83.6L169.4 84.4L169.0 86.4L169.0 146.6L169.3 148.5L169.8 149.2L170.3 149.5L171.4 149.8L177.1 149.9L183.9 149.8L184.8 149.7L185.3 149.4L186.0 148.6L186.2 147.4L186.2 129.1L186.4 128.0L186.9 127.2L187.6 126.8L188.5 126.6L201.6 126.5L203.6 126.3L206.2 125.5L209.8 123.9L212.6 121.9L215.3 119.1L217.5 115.8L219.4 111.9L220.1 108.6L220.4 105.8L220.3 102.9L220.0 100.2L219.5 98.6L216.9 93.0L214.7 90.0L213.0 88.2L210.9 86.6L209.0 85.4ZM186.9 98.1L187.5 97.7L188.4 97.5L196.2 97.4L197.9 97.8L200.0 99.1L201.1 100.1L201.9 101.2L202.4 102.4L202.8 104.0L202.8 105.5L202.5 107.1L202.0 108.2L201.3 109.4L199.2 111.3L198.1 111.9L196.8 112.3L194.8 112.5L188.6 112.5L187.8 112.4L187.1 112.0L186.5 111.2L186.4 110.1L186.3 100.0L186.5 98.9ZM231.2 83.5L230.5 84.5L230.2 86.1L230.2 146.9L230.4 148.1L230.8 149.1L231.5 149.7L232.6 149.9L277.1 149.9L278.4 149.5L279.3 148.4L279.6 146.5L279.6 137.2L279.3 135.9L278.6 135.0L277.6 134.6L274.9 134.5L259.9 134.6L249.2 134.5L248.2 134.0L247.7 133.1L247.5 129.1L247.6 124.6L248.1 123.7L248.8 123.2L249.4 123.1L269.9 123.0L270.8 122.6L271.4 121.7L271.7 120.6L271.8 118.8L271.8 112.1L271.2 110.8L270.2 109.9L268.6 109.7L250.6 109.7L249.0 109.6L248.2 109.2L247.7 108.1L247.5 106.2L247.5 101.0L247.9 99.5L248.9 98.7L250.4 98.5L275.4 98.5L276.5 98.4L277.2 98.2L277.8 97.7L278.2 97.0L278.5 94.4L278.5 86.2L278.4 85.0L278.0 84.1L277.5 83.6L276.9 83.3L274.8 83.1L232.8 83.1L231.9 83.2ZM288.3 83.4L287.4 84.3L287.1 85.5L287.0 94.2L287.2 96.8L287.7 97.7L288.4 98.2L289.6 98.5L302.6 98.6L303.8 99.0L304.5 100.1L304.6 101.9L304.6 146.2L304.8 147.9L305.0 148.7L305.5 149.3L306.0 149.6L307.6 149.9L318.2 149.9L320.4 149.5L321.1 149.0L321.5 148.4L321.9 145.8L321.8 124.6L322.0 99.9L322.6 99.0L323.6 98.6L336.5 98.5L337.6 98.3L338.6 97.8L339.3 96.8L339.5 95.2L339.5 86.4L339.2 84.5L338.6 83.8L337.9 83.4L335.0 83.1L290.1 83.1Z"/></svg>
+  </a>
+
+  <div class="barra__dir">
+    <p class="barra__horario">Seg a sex, 7h às 18h<br>Sáb, 7h30 às 12h</p>
+    <a class="botao" href="#agendar" data-magnetico>
+      <span class="botao__fundo" aria-hidden="true"></span>
+      <span class="botao__texto">Agendar</span>
+      <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4.5 11.5 L11.5 4.5 M5.5 4.5 H11.5 V10.5"/></svg></span>
+    </a>
+  </div>
+</header>
+
+
+  <main>
+    <section class="hero" id="topo" aria-labelledby="hero-titulo">
+  <div class="hero__topo">
+    <h1 class="hero__titulo display" id="hero-titulo">
+      <span class="hero__mascara"><span class="hero__linha">Cuidado de</span></span>
+      <span class="hero__mascara"><span class="hero__linha">melhor amigo</span></span>
+    </h1>
+    <ul class="hero__pilulas">
+      <li class="pilula hero__pilula hero__pilula--1" style="--giro:-6deg"><span class="pilula__mascara"><span class="pilula__texto">Clínica veterinária</span></span></li>
+      <li class="pilula hero__pilula hero__pilula--2" style="--giro:3deg"><span class="pilula__mascara"><span class="pilula__texto">Pet shop</span></span></li>
+      <li class="pilula hero__pilula hero__pilula--3" style="--giro:-4deg"><span class="pilula__mascara"><span class="pilula__texto">Banho e tosa</span></span></li>
+    </ul>
+  </div>
+
+  <div class="hero__cena">
+    <img class="hero__poster" src="./img/hero-base.webp" width="1280" height="720" fetchpriority="high"
+      alt="Uma veterinária e um tutor andando com placas que formam o nome med pet, com um salsicha e um gato frajola">
+    <video class="hero__video" muted playsinline loop preload="auto" aria-hidden="true" data-src="./video/hero.mp4"></video>
+    <canvas class="hero__canvas" aria-hidden="true"></canvas>
+  </div>
+
+  <svg class="hero__laco hero__laco--esq" viewBox="0 0 300 760" aria-hidden="true">
+    <path d="M-70 40 C 70 70, 230 190, 226 360 C 222 520, 70 590, 34 500 C -4 404, 138 352, 214 444 C 290 536, 190 690, -70 740"/>
+  </svg>
+  <svg class="hero__laco hero__laco--dir" viewBox="0 0 300 640" aria-hidden="true">
+    <path d="M370 30 C 210 28, 72 120, 82 262 C 92 400, 262 418, 272 312 C 282 214, 132 196, 120 308 C 108 432, 236 548, 370 586"/>
+  </svg>
+</section>
+
+<div class="fita" aria-hidden="true">
+  <svg class="fita__svg" viewBox="0 0 1440 300">
+    <defs>
+      <path id="fita-caminho" d="M-140 246 C 280 262, 860 170, 1580 40"/>
+      <mask id="fita-mascara" maskUnits="userSpaceOnUse" x="-200" y="-200" width="1840" height="700">
+        <path class="fita__mascara" d="M-140 246 C 280 262, 860 170, 1580 40"/>
+      </mask>
+    </defs>
+    <path class="fita__faixa" d="M-140 246 C 280 262, 860 170, 1580 40"/>
+    <g class="fita__grupo" mask="url(#fita-mascara)">
+      <text class="fita__texto" dy="0.34em"><textPath href="#fita-caminho" startOffset="0"><tspan class="fita__unidade">Vacina em dia • Banho tomado • Rabo abanando • </tspan>Vacina em dia • Banho tomado • Rabo abanando • Vacina em dia • Banho tomado • Rabo abanando • Vacina em dia • Banho tomado • Rabo abanando • </textPath></text>
+    </g>
+  </svg>
+</div>
+
+    <!-- Sobre: o parágrafo fica preso na tela e acende letra por letra presa à rolagem: a letra sai da tinta apagada,
+     pula na tinta cheia e assenta escura. Três pílulas saltam pelo caminho. -->
+<section class="sobre" id="sobre" data-cena aria-labelledby="sobre-rotulo">
+  <div class="sobre__palco">
+    <p class="rotulo sobre__rotulo" id="sobre-rotulo">Um pouco sobre a gente</p>
+    <p class="sobre__texto" data-acende>
+      <span data-frase>A gente cuida do seu melhor amigo num endereço só.</span>
+      <span data-frase>Tem consulta, vacina, exame, castração e internação.</span>
+      <span data-frase>Tem também banho, tosa e pet shop.</span>
+      <span data-frase>Tudo para dar mais qualidade de vida a quem já faz parte da família.</span>
+    </p>
+    <ul class="sobre__pilulas">
+      <li class="pilula pilula--site sobre__pilula sobre__pilula--1" style="--giro:-7deg">Jardim Celeste, Sinop</li>
+      <li class="pilula pilula--site sobre__pilula sobre__pilula--2" style="--giro:5deg">4,7 no Google</li>
+      <li class="pilula pilula--site sobre__pilula sobre__pilula--3" style="--giro:-3deg">Com a Dra. Angela</li>
+    </ul>
+  </div>
+</section>
+
+    <!-- Fita de fotos: corre sozinha para a esquerda e acelera um pouco com a rolagem (motion/vitrine.js). -->
+<section class="vitrine" data-cena aria-label="Fotos da clínica e dos pets atendidos">
+  <div class="vitrine__trilho" data-vitrine>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-1.webp" alt="Veterinária da Med Pet com um cachorro preto, branco e caramelo" width="720" height="720" loading="lazy"></figure>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-2.webp" alt="Veterinária abraçando um labrador na mesa de atendimento" width="720" height="720" loading="lazy"></figure>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-3.webp" alt="Veterinária com dois filhotes brancos no colo" width="720" height="720" loading="lazy"></figure>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-4.webp" alt="Veterinária ao lado de um buldogue de gravata" width="720" height="720" loading="lazy"></figure>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-5.webp" alt="Veterinária com um labrador filhote no colo" width="720" height="720" loading="lazy"></figure>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-6.webp" alt="Shih-tzu de pelo ruivo e laço azul" width="720" height="720" loading="lazy"></figure>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-7.webp" alt="Veterinária com uma golden na loja da Med Pet" width="720" height="720" loading="lazy"></figure>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-8.webp" alt="Veterinária sorrindo ao lado de uma cadela com os filhotes" width="720" height="720" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- Pacientes: seis cards que abrem de um recorte pequeno e assentam inclinando em 3D; no hover (ou no toque), um
+     pincel da tinta atravessa a foto e deixa o desenho do mesmo bicho no lugar (motion/pacientes.js). -->
+<section class="pacientes" id="pacientes" aria-labelledby="pacientes-titulo">
+  <header class="cabeca">
+    <p class="rotulo cabeca__rotulo">Clientes de 4 patas</p>
+    <div class="titulo-duplo" data-titulo-duplo>
+      <h2 class="titulo-duplo__preto display" id="pacientes-titulo">Quem já passou<br>por aqui</h2>
+      <p class="titulo-duplo__tinta display" aria-hidden="true">Quem já passou<br>por aqui</p>
+    </div>
+  </header>
+
+  <div class="pacientes__grade">
+    <article class="caso" data-caso>
+      <div class="caso__moldura"><div class="caso__img">
+        <img class="caso__foto" src="./img/fotos/caso-1.webp" alt="Floriano, pug de lenço preto" width="800" height="1000" loading="lazy">
+        <img class="caso__desenho" src="./img/desenhos/caso-1.webp" alt="" width="800" height="1000" loading="lazy">
+      </div></div>
+      <div class="caso__legenda">
+        <span class="caso__inicial" aria-hidden="true">F</span>
+        <h3 class="caso__nome">Floriano</h3>
+        <p class="caso__info">Pug · charme e simpatia</p>
+      </div>
+    </article>
+    <article class="caso" data-caso>
+      <div class="caso__moldura"><div class="caso__img">
+        <img class="caso__foto" src="./img/fotos/caso-2.webp" alt="Malu, cachorrinha de lenço do Brasil e laço verde" width="800" height="1000" loading="lazy">
+        <img class="caso__desenho" src="./img/desenhos/caso-2.webp" alt="" width="800" height="1000" loading="lazy">
+      </div></div>
+      <div class="caso__legenda">
+        <span class="caso__inicial" aria-hidden="true">M</span>
+        <h3 class="caso__nome">Malu</h3>
+        <p class="caso__info">Torcedora oficial do Brasil</p>
+      </div>
+    </article>
+    <article class="caso" data-caso>
+      <div class="caso__moldura"><div class="caso__img">
+        <img class="caso__foto" src="./img/fotos/caso-3.webp" alt="Gato persa laranja" width="800" height="1000" loading="lazy">
+        <img class="caso__desenho" src="./img/desenhos/caso-3.webp" alt="" width="800" height="1000" loading="lazy">
+      </div></div>
+      <div class="caso__legenda">
+        <span class="caso__inicial" aria-hidden="true">P</span>
+        <h3 class="caso__nome">Persa</h3>
+        <p class="caso__info">Bravo só na foto</p>
+      </div>
+    </article>
+    <article class="caso" data-caso>
+      <div class="caso__moldura"><div class="caso__img">
+        <img class="caso__foto" src="./img/fotos/caso-4.webp" alt="Bud, labrador filhote, com a língua de fora" width="800" height="1000" loading="lazy">
+        <img class="caso__desenho" src="./img/desenhos/caso-4.webp" alt="" width="800" height="1000" loading="lazy">
+      </div></div>
+      <div class="caso__legenda">
+        <span class="caso__inicial" aria-hidden="true">B</span>
+        <h3 class="caso__nome">Bud</h3>
+        <p class="caso__info">Labrador · dia de vacina</p>
+      </div>
+    </article>
+    <article class="caso" data-caso>
+      <div class="caso__moldura"><div class="caso__img">
+        <img class="caso__foto" src="./img/fotos/caso-5.webp" alt="Yorkshire de laço rosa e vestido de oncinha" width="800" height="1000" loading="lazy">
+        <img class="caso__desenho" src="./img/desenhos/caso-5.webp" alt="" width="800" height="1000" loading="lazy">
+      </div></div>
+      <div class="caso__legenda">
+        <span class="caso__inicial" aria-hidden="true">Y</span>
+        <h3 class="caso__nome">Yorkshire</h3>
+        <p class="caso__info">Saiu pronta pro desfile</p>
+      </div>
+    </article>
+    <article class="caso" data-caso>
+      <div class="caso__moldura"><div class="caso__img">
+        <img class="caso__foto" src="./img/fotos/caso-6.webp" alt="Pitanga, golden retriever, na mesa de tosa" width="800" height="1000" loading="lazy">
+        <img class="caso__desenho" src="./img/desenhos/caso-6.webp" alt="" width="800" height="1000" loading="lazy">
+      </div></div>
+      <div class="caso__legenda">
+        <span class="caso__inicial" aria-hidden="true">P</span>
+        <h3 class="caso__nome">Pitanga</h3>
+        <p class="caso__info">Golden · tosa da raça</p>
+      </div>
+    </article>
+  </div>
+
+</section>
+
+<!-- Fecho da grade: a frase da tinta com duas pílulas e o botão para o Instagram -->
+<section class="pacientes-fim" data-fecho aria-labelledby="pacientes-fim-titulo">
+  <div class="pacientes__fim">
+    <h2 class="pacientes__frase display" id="pacientes-fim-titulo">A gente podia continuar,<br>mas o Instagram tem mais.</h2>
+    <span class="pilula pilula--site pacientes__pilula pacientes__pilula--1" style="--giro:-6deg" aria-hidden="true">dicas e novidades</span>
+    <span class="pilula pilula--site pacientes__pilula pacientes__pilula--2" style="--giro:4deg" aria-hidden="true">bicho de toda cor</span>
+    <a class="botao botao--grande pacientes__botao" href="https://www.instagram.com/medpetclinicaveterinaria/" target="_blank" rel="noopener" data-magnetico>
+      <span class="botao__fundo" aria-hidden="true"></span>
+      <span class="botao__texto">Ver no Instagram</span>
+      <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4.5 11.5 L11.5 4.5 M5.5 4.5 H11.5 V10.5"/></svg></span>
+    </a>
+  </div>
+</section>
+
+    <!-- Serviços: um fio grosso da tinta (a guia) serpenteia pela seção e se desenha com a rolagem. Cada serviço é uma conta
+     no fio: quando o fio chega, o ícone abre entre as duas palavras e o balão com a descrição salta inclinado
+     (motion/fio.js monta o caminho pelos ícones e cuida do resto). -->
+<section class="servicos" id="servicos" data-cena aria-labelledby="servicos-titulo">
+  <header class="cabeca cabeca--esq">
+    <p class="rotulo cabeca__rotulo">Serviços</p>
+    <div class="titulo-duplo" data-titulo-duplo>
+      <h2 class="titulo-duplo__preto display" id="servicos-titulo">O que a<br>gente faz</h2>
+      <p class="titulo-duplo__tinta display" aria-hidden="true">O que a<br>gente faz</p>
+    </div>
+  </header>
+
+  <div class="servicos__corpo" data-fio>
+    <svg class="fio" aria-hidden="true">
+      <path class="fio__base"/>
+      <path class="fio__tinta"/>
+      <g class="fio__plaquinha">
+        <circle r="13" class="fio__argola"/>
+        <path class="fio__osso" d="M-30 -10 a10 10 0 1 1 10 -10 h40 a10 10 0 1 1 10 10 a10 10 0 1 1 -10 10 h-40 a10 10 0 1 1 -10 -10z" transform="translate(0 34)"/>
+      </g>
+    </svg>
+
+    <ol class="servicos__lista">
+      <li class="servico" style="--x:66%; --i:0">
+        <h3 class="servico__nome display"><span class="servico__palavra">Consulta</span><span class="servico__icone"><svg viewBox="0 0 64 64" class="icone icone--estetoscopio"><path class="ic-linha" d="M17 8 V24 Q17 38 30 38 Q43 38 43 24 V8"/><path class="ic-linha" d="M30 38 V45 Q30 56 40 56 Q49 56 49 47 V42"/><g class="ic-pendulo"><circle class="ic-tinta" cx="49" cy="36" r="7"/><circle class="ic-linha" cx="49" cy="36" r="7"/></g><path class="ic-linha" d="M13 8 H21 M39 8 H47"/></svg></span><span class="servico__palavra">geral</span></h3>
+        <p class="servico__balao">Coceira, espirro, falta de apetite: traga o bicho e conte tudo, até o chinelo que ele comeu.</p>
+      </li>
+      <li class="servico" style="--x:27%; --i:1">
+        <h3 class="servico__nome display"><span class="servico__palavra">Vacinas</span><span class="servico__icone"><svg viewBox="0 0 64 64" class="icone icone--seringa"><g transform="rotate(-45 32 32)"><rect class="ic-papel" x="22" y="14" width="20" height="32" rx="3"/><rect class="ic-tinta ic-liquido" x="22" y="30" width="20" height="16" rx="2"/><rect class="ic-linha" x="22" y="14" width="20" height="32" rx="3"/><g class="ic-embolo"><path class="ic-linha" d="M32 14 V2 M25 2 H39"/></g><path class="ic-linha" d="M18 14 H46 M32 46 V52 M32 52 V62"/></g></svg></span><span class="servico__palavra">em dia</span></h3>
+        <p class="servico__balao">Filhote ou adulto: traga a carteirinha e a gente confere o que falta.</p>
+      </li>
+      <li class="servico" style="--x:58%; --i:2">
+        <h3 class="servico__nome display"><span class="servico__palavra">Exames</span><span class="servico__icone"><svg viewBox="0 0 64 64" class="icone icone--tubo"><path class="ic-papel" d="M22 6 H42 V48 A10 10 0 0 1 22 48 Z"/><path class="ic-tinta" d="M22 30 H42 V48 A10 10 0 0 1 22 48 Z"/><path class="ic-linha" d="M22 6 H42 V48 A10 10 0 0 1 22 48 Z M18 6 H46"/><circle class="ic-bolha ic-bolha--1" cx="29" cy="44" r="2.6"/><circle class="ic-bolha ic-bolha--2" cx="35" cy="48" r="2"/><circle class="ic-bolha ic-bolha--3" cx="32" cy="40" r="1.6"/></svg></span><span class="servico__palavra">veterinários</span></h3>
+        <p class="servico__balao">Hemograma, ultrassom e outros, para entender o que o bicho não sabe contar.</p>
+      </li>
+      <li class="servico" style="--x:72%; --i:3">
+        <h3 class="servico__nome display"><span class="servico__palavra">Castração</span><span class="servico__icone"><svg viewBox="0 0 64 64" class="icone icone--curativo"><g class="ic-balanca"><g transform="rotate(-35 32 32)"><rect class="ic-papel" x="6" y="22" width="52" height="20" rx="10"/><rect class="ic-tinta" x="22" y="22" width="20" height="20"/><rect class="ic-linha" x="6" y="22" width="52" height="20" rx="10"/><path class="ic-linha" d="M22 22 V42 M42 22 V42"/><circle class="ic-ponto" cx="13" cy="29" r="1.4"/><circle class="ic-ponto" cx="13" cy="35" r="1.4"/><circle class="ic-ponto" cx="51" cy="29" r="1.4"/><circle class="ic-ponto" cx="51" cy="35" r="1.4"/></g></g></svg></span><span class="servico__palavra">com cuidado</span></h3>
+        <p class="servico__balao">Sempre com avaliação veterinária antes, para definir a hora certa.</p>
+      </li>
+      <li class="servico" style="--x:32%; --i:4">
+        <h3 class="servico__nome display"><span class="servico__palavra">Internação</span><span class="servico__icone"><svg viewBox="0 0 64 64" class="icone icone--coracao"><g class="ic-bate"><path class="ic-tinta" d="M32 54 C 10 40, 4 26, 12 16 C 19 8, 28 11, 32 19 C 36 11, 45 8, 52 16 C 60 26, 54 40, 32 54Z"/><path class="ic-linha" d="M32 54 C 10 40, 4 26, 12 16 C 19 8, 28 11, 32 19 C 36 11, 45 8, 52 16 C 60 26, 54 40, 32 54Z"/></g><path class="ic-pulso" pathLength="1" d="M4 34 H20 L25 26 L30 42 L35 30 L38 34 H60"/></svg></span><span class="servico__palavra">se precisar</span></h3>
+        <p class="servico__balao">Para quando o bicho precisa ficar em observação. Consulte a disponibilidade.</p>
+      </li>
+      <li class="servico" style="--x:63%; --i:5">
+        <h3 class="servico__nome display"><span class="servico__palavra">Banho</span><span class="servico__icone"><svg viewBox="0 0 64 64" class="icone icone--banho"><path class="ic-tinta" d="M8 32 H56 V38 Q56 52 42 52 H22 Q8 52 8 38 Z"/><path class="ic-linha" d="M5 32 H59 M8 32 V38 Q8 52 22 52 H42 Q56 52 56 38 V32 M19 52 L16 58 M45 52 L48 58"/><g><circle class="ic-espuma ic-bolha--1" cx="20" cy="26" r="6"/><circle class="ic-espuma ic-bolha--2" cx="33" cy="24" r="8"/><circle class="ic-espuma ic-bolha--3" cx="45" cy="27" r="5"/></g></svg></span><span class="servico__palavra">e tosa</span></h3>
+        <p class="servico__balao">Cheiroso e de pelo em ordem. Vai viajar? Reserve com antecedência.</p>
+      </li>
+      <li class="servico" style="--x:34%; --i:6">
+        <h3 class="servico__nome display"><span class="servico__palavra">Pet</span><span class="servico__icone"><svg viewBox="0 0 64 64" class="icone icone--sacola"><g class="ic-balanca"><path class="ic-tinta" d="M12 20 H52 L56 58 H8 Z"/><path class="ic-linha" d="M12 20 H52 L56 58 H8 Z M22 26 V16 Q22 6 32 6 Q42 6 42 16 V26"/><ellipse class="ic-bolha-fixa" cx="32" cy="46" rx="7" ry="5.5"/><circle class="ic-bolha-fixa" cx="23" cy="39" r="2.8"/><circle class="ic-bolha-fixa" cx="29" cy="35" r="2.8"/><circle class="ic-bolha-fixa" cx="35" cy="35" r="2.8"/><circle class="ic-bolha-fixa" cx="41" cy="39" r="2.8"/></g></svg></span><span class="servico__palavra">shop</span></h3>
+        <p class="servico__balao">Guia, roupinha, caixa de transporte e aquele mimo que ele escolheu sozinho.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+    <!-- Baralho com dicas (na demo eram depoimentos: para voltar a eles, so com textos reais e autorizados): um baralho de cartões tortos num bloco da tinta. Clique na metade de cima (ou seta para cima, ou
+     arrastar para cima no toque) tira o cartão da frente para o alto e ele volta pelo fundo; a metade de baixo traz o
+     de baixo de volta. Sozinho, o baralho anda a cada ~5 s enquanto ninguém mexe (motion/baralho.js). -->
+<section class="depoimentos" id="depoimentos" data-cena aria-labelledby="depoimentos-titulo">
+  <header class="cabeca">
+    <p class="rotulo cabeca__rotulo">Dicas</p>
+    <div class="titulo-duplo" data-titulo-duplo>
+      <h2 class="titulo-duplo__preto display" id="depoimentos-titulo">Antes de<br>sair de casa</h2>
+      <p class="titulo-duplo__tinta display" aria-hidden="true">Antes de<br>sair de casa</p>
+    </div>
+  </header>
+
+  <div class="baralho" data-baralho data-tinta tabindex="0" role="region" aria-roledescription="carrossel" aria-label="Dicas para o dia da consulta. Use as setas para cima e para baixo.">
+    <ol class="baralho__pilha">
+      <li class="cartao" aria-roledescription="dica">
+        <p class="cartao__titulo display">Gato viaja melhor na caixinha</p>
+        <div class="cartao__pe">
+          <div class="cartao__quem"><span class="cartao__avatar" aria-hidden="true">1</span><span><strong>Dica 1</strong>para gatos</span></div>
+          <p class="cartao__texto">Deixe a caixa de transporte aberta em casa uns dias antes, com uma manta dentro. No dia, ela já tem cheiro de casa.</p>
+        </div>
+      </li>
+      <li class="cartao" aria-roledescription="dica">
+        <p class="cartao__titulo display">Cachorro na guia, até o bonzinho</p>
+        <div class="cartao__pe">
+          <div class="cartao__quem"><span class="cartao__avatar" aria-hidden="true">2</span><span><strong>Dica 2</strong>para cães</span></div>
+          <p class="cartao__texto">Na rua e na recepção tem bicho e cheiro novo. Com a guia curta, todo mundo fica mais tranquilo.</p>
+        </div>
+      </li>
+      <li class="cartao" aria-roledescription="dica">
+        <p class="cartao__titulo display">A carteirinha de vacina vem junto</p>
+        <div class="cartao__pe">
+          <div class="cartao__quem"><span class="cartao__avatar" aria-hidden="true">3</span><span><strong>Dica 3</strong>para todos</span></div>
+          <p class="cartao__texto">Com ela em mãos, fica fácil ver o que está em dia e qual é a próxima dose.</p>
+        </div>
+      </li>
+      <li class="cartao" aria-roledescription="dica">
+        <p class="cartao__titulo display">Anote o que mudou no seu bicho</p>
+        <div class="cartao__pe">
+          <div class="cartao__quem"><span class="cartao__avatar" aria-hidden="true">4</span><span><strong>Dica 4</strong>para a consulta</span></div>
+          <p class="cartao__texto">Quando começou, quantas vezes e o que ele comeu. Foto e vídeo no celular ajudam bastante.</p>
+        </div>
+      </li>
+      <li class="cartao" aria-roledescription="dica">
+        <p class="cartao__titulo display">Jejum? Só se a equipe pedir</p>
+        <div class="cartao__pe">
+          <div class="cartao__quem"><span class="cartao__avatar" aria-hidden="true">5</span><span><strong>Dica 5</strong>exames e cirurgia</span></div>
+          <p class="cartao__texto">Vai fazer exame ou castração? Pergunte antes se precisa de jejum e por quanto tempo.</p>
+        </div>
+      </li>
+    </ol>
+    <div class="baralho__marcas" aria-hidden="true"></div>
+    <span class="baralho__cursor" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 19 V5 M6 11 L12 5 L18 11"/></svg></span>
+    <p class="sr" aria-live="polite" data-baralho-aviso></p>
+  </div>
+</section>
+
+    <!-- Dúvidas: as perguntas são balões de conversa. Abrir encolhe o balão da pergunta para a metade, com contorno, e a
+     resposta sai como balão da clínica, à direita, com o avatar dela (motion/faq.js). O cachorro de cone dorme ao lado. -->
+<section class="faq" id="duvidas" aria-labelledby="faq-titulo">
+  <div class="faq__esq">
+    <header class="cabeca cabeca--esq">
+      <p class="rotulo cabeca__rotulo">Perguntas frequentes</p>
+      <div class="titulo-duplo" data-titulo-duplo>
+        <h2 class="titulo-duplo__preto display" id="faq-titulo">O que todo<br>tutor pergunta</h2>
+        <p class="titulo-duplo__tinta display" aria-hidden="true">O que todo<br>tutor pergunta</p>
+      </div>
+    </header>
+    <figure class="faq__soneca">
+      <img src="./img/dormindo.webp" width="900" height="618" loading="lazy" alt="Cachorro dormindo de cone numa almofada, com a pata enfaixada">
+      <svg class="faq__zzz" viewBox="0 0 120 120" aria-hidden="true">
+        <path class="zzz zzz--1" d="M14 86 H34 L14 106 H34"/>
+        <path class="zzz zzz--2" d="M44 56 H70 L44 82 H70"/>
+        <path class="zzz zzz--3" d="M80 16 H112 L80 48 H112"/>
+      </svg>
+    </figure>
+  </div>
+
+  <ul class="faq__lista" data-faq>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r1" id="p1">Como eu marco um horário?</button>
+      <div class="pergunta__resposta" id="r1" role="region" aria-labelledby="p1"><p>Pelo WhatsApp (66) 99961-8080. Conte o que o seu pet precisa e a equipe responde com a disponibilidade.</p><span class="avatar-marca" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M14 46 V27 Q14 18 23 18 Q32 18 32 27 V46 M32 27 Q32 18 41 18 Q50 18 50 27 V46"/></svg></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r2" id="p2">Qual é o horário de atendimento?</button>
+      <div class="pergunta__resposta" id="r2" role="region" aria-labelledby="p2"><p>De segunda a sexta, das 7h às 18h. Aos sábados, das 7h30 às 12h.</p><span class="avatar-marca" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M14 46 V27 Q14 18 23 18 Q32 18 32 27 V46 M32 27 Q32 18 41 18 Q50 18 50 27 V46"/></svg></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r3" id="p3">Onde fica a clínica?</button>
+      <div class="pergunta__resposta" id="r3" role="region" aria-labelledby="p3"><p>Na Av. das Itaúbas, 518 A, no Jardim Celeste, em Sinop. O link do mapa está no fim da página.</p><span class="avatar-marca" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M14 46 V27 Q14 18 23 18 Q32 18 32 27 V46 M32 27 Q32 18 41 18 Q50 18 50 27 V46"/></svg></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r10" id="p10">Quem vai atender o meu pet?</button>
+      <div class="pergunta__resposta" id="r10" role="region" aria-labelledby="p10"><p>A Dra. Angela Paula P. Nascimento, médica-veterinária (CRMV-MT 5354), e a equipe da Med Pet.</p><span class="avatar-marca" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M14 46 V27 Q14 18 23 18 Q32 18 32 27 V46 M32 27 Q32 18 41 18 Q50 18 50 27 V46"/></svg></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r4" id="p4">E se for urgente?</button>
+      <div class="pergunta__resposta" id="r4" role="region" aria-labelledby="p4"><p>No horário de atendimento, ligue antes de sair de casa. Fora dele, procure na hora um plantão veterinário 24 horas.</p><span class="avatar-marca" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M14 46 V27 Q14 18 23 18 Q32 18 32 27 V46 M32 27 Q32 18 41 18 Q50 18 50 27 V46"/></svg></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r5" id="p5">Com que idade o gato pode ser castrado?</button>
+      <div class="pergunta__resposta" id="r5" role="region" aria-labelledby="p5"><p>A partir dos 5 a 6 meses, sempre com avaliação e acompanhamento veterinário.</p><span class="avatar-marca" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M14 46 V27 Q14 18 23 18 Q32 18 32 27 V46 M32 27 Q32 18 41 18 Q50 18 50 27 V46"/></svg></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r6" id="p6">Vou viajar com o meu pet. Precisa de atestado?</button>
+      <div class="pergunta__resposta" id="r6" role="region" aria-labelledby="p6"><p>O atestado de viagem confirma que ele está saudável e vacinado para o trajeto. Ele sai depois de uma consulta, então marque com antecedência.</p><span class="avatar-marca" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M14 46 V27 Q14 18 23 18 Q32 18 32 27 V46 M32 27 Q32 18 41 18 Q50 18 50 27 V46"/></svg></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r7" id="p7">Vocês fazem banho e tosa?</button>
+      <div class="pergunta__resposta" id="r7" role="region" aria-labelledby="p7"><p>Sim, no mesmo endereço da clínica. Em véspera de feriado e de férias, reserve antes.</p><span class="avatar-marca" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M14 46 V27 Q14 18 23 18 Q32 18 32 27 V46 M32 27 Q32 18 41 18 Q50 18 50 27 V46"/></svg></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r8" id="p8">Quanto custa uma consulta?</button>
+      <div class="pergunta__resposta" id="r8" role="region" aria-labelledby="p8"><p>A equipe informa o valor pelo WhatsApp, junto com o horário disponível.</p><span class="avatar-marca" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M14 46 V27 Q14 18 23 18 Q32 18 32 27 V46 M32 27 Q32 18 41 18 Q50 18 50 27 V46"/></svg></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r9" id="p9">Por que tanto bicho desenhado no site?</button>
+      <div class="pergunta__resposta" id="r9" role="region" aria-labelledby="p9"><p>Porque quem gosta de bicho gosta até no papel.</p><span class="avatar-marca" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M14 46 V27 Q14 18 23 18 Q32 18 32 27 V46 M32 27 Q32 18 41 18 Q50 18 50 27 V46"/></svg></span></div>
+    </li>
+  </ul>
+</section>
+
+  </main>
+  <!-- Rodapé: bloco inteiro na tinta. O título sobe por linhas com mola; o nome gigante nasce achatado no pé e estica
+     até o tamanho com uma mola elástica (motion/rodape.js). -->
+<footer class="rodape" id="agendar" data-tinta aria-labelledby="rodape-titulo">
+  <div class="rodape__topo">
+    <div class="rodape__chamada">
+      <h2 class="rodape__titulo display" id="rodape-titulo">
+        <span class="rodape__mascara"><span class="rodape__linha">O rabo já abanou?</span></span>
+        <span class="rodape__mascara"><span class="rodape__linha">Bora marcar?</span></span>
+      </h2>
+      <a class="botao botao--claro botao--grande" href="https://wa.me/5566999618080?text=Ol%C3%A1%2C%20Med%20Pet!%20Quero%20agendar%20um%20atendimento%20para%20o%20meu%20pet." target="_blank" rel="noopener" data-magnetico>
+        <span class="botao__fundo" aria-hidden="true"></span>
+        <span class="botao__texto">Agendar pelo WhatsApp</span>
+        <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4.5 11.5 L11.5 4.5 M5.5 4.5 H11.5 V10.5"/></svg></span>
+      </a>
+      <div class="rodape__contato">
+        <p class="rodape__rotulo">Fale com a gente</p>
+        <a class="rodape__link" href="tel:+5566999618080">(66) 99961-8080</a>
+      </div>
+    </div>
+
+    <div class="rodape__colunas">
+      <nav class="rodape__bloco" aria-label="Menu do rodapé">
+        <p class="rodape__rotulo">Menu</p>
+        <a class="rodape__link" href="#servicos">Serviços</a>
+        <a class="rodape__link" href="#sobre">Sobre</a>
+        <a class="rodape__link" href="#pacientes">Quem já veio</a>
+        <a class="rodape__link" href="#duvidas">Dúvidas</a>
+      </nav>
+      <div class="rodape__bloco">
+        <p class="rodape__rotulo">Redes</p>
+        <a class="rodape__link rodape__link--seta" href="https://www.instagram.com/medpetclinicaveterinaria/" target="_blank" rel="noopener">Instagram<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5 L11.5 4.5 M5.5 4.5 H11.5 V10.5"/></svg></a>
+        <a class="rodape__link rodape__link--seta" href="https://www.google.com/maps/search/?api=1&amp;query=Med%20Pet%20Cl%C3%ADnica%20Veterin%C3%A1ria%20e%20Pet%20Shop%20Sinop%20MT" target="_blank" rel="noopener">Google Maps<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5 L11.5 4.5 M5.5 4.5 H11.5 V10.5"/></svg></a>
+        <a class="rodape__link rodape__link--seta" href="https://wa.me/5566999618080?text=Ol%C3%A1%2C%20Med%20Pet!%20Quero%20agendar%20um%20atendimento%20para%20o%20meu%20pet." target="_blank" rel="noopener">WhatsApp<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5 L11.5 4.5 M5.5 4.5 H11.5 V10.5"/></svg></a>
+      </div>
+      <div class="rodape__bloco">
+        <p class="rodape__rotulo">Horário</p>
+        <p class="rodape__texto">Seg a sex, 7h às 18h<br>Sáb, 7h30 às 12h</p>
+        <p class="rodape__rotulo rodape__rotulo--2">Endereço</p>
+        <p class="rodape__texto">Av. das Itaúbas, 518 A<br>Jardim Celeste<br>Sinop, MT</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="rodape__nome" aria-hidden="true">
+    <svg class="rodape__marca" viewBox="0 -44 694 232" preserveAspectRatio="none">
+      <g class="logo__tracos">
+        <path d="M12 100 V34 Q12 6 41 6 Q70 6 70 34 V100"/>
+        <path d="M70 34 Q70 6 99 6 Q128 6 128 34 V100"/>
+        <path d="M166 56 H240 Q240 6 203 6 Q166 6 166 53 Q166 100 206 100 Q228 100 240 87"/>
+        <path d="M360 53 Q360 6 319 6 Q278 6 278 53 Q278 100 319 100 Q360 100 360 53"/>
+        <path d="M360 -36 V100"/>
+        <path d="M410 6 V176"/>
+        <path d="M410 53 Q410 6 451 6 Q492 6 492 53 Q492 100 451 100 Q410 100 410 53"/>
+        <path d="M530 56 H604 Q604 6 567 6 Q530 6 530 53 Q530 100 570 100 Q592 100 604 87"/>
+        <path d="M646 -32 V70 Q646 100 673 100 H681"/>
+        <path d="M626 14 H678"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="rodape__pe">
+    <!-- identificação exigida na publicidade de estabelecimento veterinário (Resolução CFMV 1.649/2025, art. 4º, § 3º):
+         o nome e o número de inscrição no CRMV do responsável técnico. Nome e CRMV lidos na arte da propria clinica: confirmar se ela e a responsavel tecnica. -->
+    <p class="rodape__rt">Med Pet Clínica Veterinária e Pet Shop · Angela Paula P. Nascimento, médica-veterinária, CRMV-MT 5354</p>
+    <p>© 2026 Med Pet · Sinop, MT</p>
+    <p>Feito por gente que gosta de bicho.</p>
+    <a class="rodape__link" href="#topo">Voltar ao começo ↑</a>
+  </div>
+</footer>
+
+
+</body>
+</html>
